@@ -2,7 +2,7 @@
 
 employee_name = "Ali Ahmed"
 department = "Human Resources"
-salary = 70000
+salary = 90000
 bonus = 10000
 
 # Calculate gross salary
