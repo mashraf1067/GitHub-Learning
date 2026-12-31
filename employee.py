@@ -2,7 +2,7 @@
 
 employee_name = "Ali Ahmed"
 department = "Human Resources"
-salary = 50000
+salary = 70000
 bonus = 5000
 
 total_salary = salary + bonus
