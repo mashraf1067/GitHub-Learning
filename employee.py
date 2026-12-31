@@ -3,7 +3,7 @@
 employee_name = "Ali Ahmed"
 department = "Human Resources"
 salary = 70000
-bonus = 5000
+bonus = 10000
 
 # Calculate gross salary
 total_salary = salary + bonus
@@ -23,4 +23,3 @@ print("Bonus:", bonus)
 print("Gross Salary:", total_salary)
 print("Deduction:", deduction)
 print("Net Salary:", net_salary)
-
